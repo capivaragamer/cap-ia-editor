@@ -1,0 +1,14 @@
+AI AUTO EDITOR — diagnóstico de IA e GPU
+== Sistema
+   Python 3.12.10 · Windows-11-10.0.26300-SP0
+   Ambiente: C:\Users\regis\Downloads\AI-AUTO-Editor-4.0\.venv-build
+
+== GPU NVIDIA (nvidia-smi)
+   NVIDIA GeForce RTX 3070 · driver 621.47 · VRAM 8.0 GB (em uso agora: 1.3 GB)
+
+== Pacotes de IA instalados
+   numpy           2.5.5
+   cv2             5.1.0
+   PySide6         6.12.1
+   faster_whisper  1.2.1
+   ctranslate2     4.9.5

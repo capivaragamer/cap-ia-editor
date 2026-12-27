@@ -1,0 +1,5 @@
+# Só para desenvolver/testar/gerar o executável
+-r requirements.txt
+scipy>=1.11          # usado pelos testes (geração de áudio sintético); o aplicativo em si NÃO depende do scipy
+pyinstaller>=6.6
+scenedetect[opencv-headless]>=0.6.4,<0.7   # o 0.7+ exige o opencv-python completo, que conflita com o headless

@@ -1,0 +1,62 @@
+﻿AI AUTO EDITOR — diagnóstico de IA e GPU
+== Sistema
+   Python 3.12.10 · Windows-11-10.0.26300-SP0
+   Ambiente: C:\Users\regis\Downloads\AI-AUTO-Editor-4.0\.venv-build
+
+== GPU NVIDIA (nvidia-smi)
+   NVIDIA GeForce RTX 3070 · driver 621.47 · VRAM 8.0 GB (em uso agora: 1.2 GB)
+
+== Pacotes de IA instalados
+   numpy           2.5.5
+   cv2             5.1.0
+   PySide6         6.12.1
+   faster_whisper  1.2.1
+   ctranslate2     4.9.5
+   torch           2.11.0+cu128
+   onnxruntime     1.32.0
+   ultralytics     8.4.261
+   scenedetect     0.6.7.1
+
+== CUDA
+   PyTorch 2.11.0+cu128 (CUDA 12.8): SEM GPU (usa a CPU)
+   ⚠ PyTorch sem CUDA: BEATs e YOLO ficam na CPU. Reinstale com INSTALAR_IA_GPU.bat.
+   CTranslate2 (faster-whisper): 0 GPU(s) CUDA — o Whisper vai rodar na CPU
+   ⚠ CTranslate2 não vê a GPU: falta cuBLAS/cuDNN ou driver. O Whisper ficará lento (CPU).
+
+== Ollama
+   modelos instalados: qwen2.5:7b
+
+== Modelos opcionais
+   BEATs (sons): não baixado
+   YOLO11x (objetos): não baixado
+
+== RESUMO
+   ⚠ PyTorch sem CUDA: BEATs e YOLO ficam na CPU. Reinstale com INSTALAR_IA_GPU.bat.
+   ⚠ CTranslate2 não vê a GPU: falta cuBLAS/cuDNN ou driver. O Whisper ficará lento (CPU).
+
+Relatório salvo em: C:\Users\regis\AppData\Local\Temp\aae_diag_widq0q35\relatorio.txt
+
+== Ollama
+   modelos instalados: a:1b, b:7b
+   a:1b: 2.0 GB carregado, 100% na GPU (respondeu em 0.0 s)
+   b:7b: 6.0 GB carregado, 40% na GPU (respondeu em 0.0 s)
+   ⚠ b:7b: só 40% na GPU — o resto roda na CPU e fica lento. Use um modelo menor ou libere VRAM.
+   ⚠ c:9b: NÃO instalado no Ollama.
+
+== Ollama
+   ⚠ Ollama não respondeu em http://127.0.0.1:9 (URLError). Abra o Ollama e tente de novo.
+[FALHA] Exportação
+        erro simulado
+[PULOU] Preview
+        stub
+[INICIO] Construir janela — 2026-12-26 15:49:10
+[OK   ] Construir janela
+        janela criada
+........................................................................NVENC falhou (O FFmpeg terminou com erro.); refazendo com a CPU.
+...................................................................................Projeto danificado C:\Users\regis\AppData\Local\Temp\tmp0vhkq_zu\p.aae: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)
+................BEATs: modo seguro não leu o checkpoint oficial (Weights only load failed); usando o modo completo verificado.
+....................................
+----------------------------------------------------------------------
+Ran 207 tests in 81.571s
+
+OK

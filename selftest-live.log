@@ -1,0 +1,60 @@
+AI AUTO EDITOR — autoteste iniciado
+[INICIO] Preparar diretório temporário e ambiente Qt — 2026-12-26 15:55:20
+[OK   ] PySide6
+        PySide6 6.12.1 / Qt 6.12.1
+[OK   ] Sistema
+        Windows-11-10.0.26300-SP0 · Python 3.12.10
+[INICIO] Tema (QSS) e fonte Inter — 2026-12-26 15:55:20
+[OK   ] Tema (QSS) e fonte Inter
+        fonte em uso: Inter
+[INICIO] Ícones vetoriais (QPainter real) — 2026-12-26 15:55:20
+[OK   ] Ícones vetoriais (QPainter real)
+        55 ícones desenhados
+[INICIO] Contexto (hardware, FFmpeg, histórico) — 2026-12-26 15:55:21
+[OK   ] Contexto (hardware, FFmpeg, histórico)
+[OK   ] Requisito: FFmpeg
+        versão 9.1-essentials_build-www.gyan.dev (C:\Users\regis\Downloads\AI-AUTO-Editor-4.0\dist\AIAutoEditor\ffmpeg\ffmpeg.exe)
+[OK   ] Requisito: Codificador H.264 (CPU)
+        libx264 disponível
+[OK   ] Requisito: GPU NVIDIA
+        NVIDIA GeForce RTX 3070 · 8 GB VRAM · driver 621.47
+[AVISO] Requisito: NVENC (exportação por GPU)
+        indisponível: a exportação usará a CPU → Atualize o driver NVIDIA.
+[OK   ] Requisito: Faster-Whisper (transcrição)
+        instalado
+[OK   ] Requisito: Ollama (IA de contexto)
+        rodando · modelo qwen2.5:7b instalado
+[OK   ] Requisito: Espaço em disco
+        646 GB livres
+[OK   ] Requisito: RAM
+        32 GB
+[INICIO] Construir a janela principal — 2026-12-26 15:55:23
+[OK   ] Construir a janela principal
+[INICIO] Todas as páginas desenham (capturas de tela) — 2026-12-26 15:55:24
+[OK   ] Todas as páginas desenham (capturas de tela)
+        capturas em C:\Users\regis\AppData\Local\Temp\aae_selftest_rveuxp__\capturas :: home 1560x940, edit 1560x940, library 1560x940, projects 1560x940, models 1560x940, export 1560x940, settings 1560x940, about 1560x940
+[INICIO] Gerar vídeo de teste (FFmpeg) — 2026-12-26 15:55:26
+[OK   ] Gerar vídeo de teste (FFmpeg)
+        4485 KB
+[INICIO] Importar → analisar → montar (automático) — 2026-12-26 15:55:27
+[OK   ] Importar → analisar → montar (automático)
+        6 momentos, 4 cortes, 17.2s
+[INICIO] Timeline: clique, arraste e desfazer com mouse real (QTest) — 2026-12-26 15:55:30
+[OK   ] Timeline: clique, arraste e desfazer com mouse real (QTest)
+        arraste contínuo, release sem mouseMove, troca de faixa e desfazer funcionam
+[INICIO] Atalho de teclado (Espaço) com teclado real — 2026-12-26 15:55:30
+[OK   ] Atalho de teclado (Espaço) com teclado real
+        Espaço reproduz/pausa
+[INICIO] Timeline: Ctrl + roda do mouse = zoom — 2026-12-26 15:55:31
+[OK   ] Timeline: Ctrl + roda do mouse = zoom
+        zoom 19 → 23 px/s
+[INICIO] Prévia renderiza o quadro da montagem — 2026-12-26 15:55:31
+[OK   ] Prévia renderiza o quadro da montagem
+        quadro 700x392; áudio da prévia: sim
+[INICIO] Exportar e validar o arquivo — 2026-12-26 15:55:31
+[OK   ] Exportar e validar o arquivo
+        saida.mp4: 701 KB, 4.6s, libx264; []
+[INICIO] Encerrar com segurança — 2026-12-26 15:55:33
+[OK   ] Encerrar com segurança
+        janela, preview e contexto encerrados sem diálogo modal
+RESULTADO: 0 falha(s), 0 pulado(s)

@@ -1,0 +1,70 @@
+﻿AI AUTO EDITOR 4.0 — COMO USAR (pacote completo)
+=================================================
+
+O QUE É ESTE ARQUIVO
+ - É o programa INTEIRO em um único ZIP: código-fonte, scripts do Windows e este guia. Você não precisa de mais nada.
+ - Ele NÃO vem como .exe pronto: o Windows gera o executável no seu PC. Para você é um clique só (passo 3).
+ - Estado: VERSÃO DE TESTE (beta técnico), não é a final. Foi verificada com testes automáticos no Linux. Ainda NÃO foi
+   testada no Windows, na sua GPU nem com vídeos reais de jogo. É isso que o seu teste vai mostrar.
+
+PASSO A PASSO
+ 1. Instale o Python 3.12 (64 bits) em python.org/downloads, se ainda não tiver. Marque "Add python.exe to PATH".
+ 2. Extraia este ZIP numa pasta curta, sem acentos nem espaços. Exemplo: C:\AIAutoEditor
+ 3. Dois cliques em COMECE_AQUI.bat. Ele baixa as dependências e o FFmpeg, gera o programa, testa o programa gerado e abre.
+    - Primeira vez: de 15 a 30 minutos. NÃO feche a janela.
+    - O programa fica em: dist\AIAutoEditor\AIAutoEditor.exe  (nas próximas vezes abra esse arquivo; crie um atalho).
+    - O Windows pode avisar "O Windows protegeu o computador" (o programa não é assinado). Clique em "Mais informações" e
+      depois em "Executar assim mesmo".
+ 4. Se aparecer erro: copie as últimas linhas da janela e me envie.
+
+OUTROS ARQUIVOS DO PACOTE
+ - GERAR_EXECUTAVEL.bat    igual ao COMECE_AQUI, mas roda também os testes automáticos antes (mais lento).
+                           Se parar nos testes: GERAR_EXECUTAVEL.bat -SkipTests  (e me diga qual teste falhou).
+ - EXECUTAR_DO_CODIGO.bat  abre direto do código, só para ver a interface (precisa do FFmpeg no PATH).
+ - INSTALAR_IA_GPU.bat     IA completa na GPU (BEATs, Silero, YOLO e PySceneDetect dentro do executável). Rode ANTES do
+                           COMECE_AQUI.bat se quiser; o download é grande.
+ - DIAGNOSTICO_IA.bat      mede GPU, VRAM, CUDA, Whisper e quanto de cada modelo do Ollama fica na GPU.
+                           Relatório em %APPDATA%\AIAutoEditor\logs\diagnostico_ia.txt
+ - DIAGNOSTICO.bat         autoteste da interface. Relatório em %APPDATA%\AIAutoEditor\logs\autoteste_relatorio.txt
+ - CORRIGIR_OPENCV.bat     só se você reaproveitar um ambiente antigo (.venv-build) e o app reclamar de OpenCV.
+
+IA OPCIONAL
+ - Os modelos são baixados na tela "Modelos" do programa.
+ - Ollama (opcional, ajuda a análise por contexto): instale em ollama.com e rode:  ollama pull qwen2.5:7b
+ - Por padrão ficam LIGADOS: transcrição (Whisper), detector de voz (Silero), cortes de cena e o Ollama.
+   Ficam DESLIGADOS: modelo visual, YOLO e BEATs. Ligue-os nas telas Modelos/Configurações depois de baixar os modelos.
+
+COMO USAR O PROGRAMA
+ 1. Importar: na tela "Edição IA", clique em "Importar Mídia" na Biblioteca, arraste os arquivos para lá ou use Ctrl+I.
+ 2. Analisar: selecione o vídeo e clique em "Analisar". O painel "Análise de Momentos" mostra o que a IA achou:
+    Ação, Falas e Diálogos, Momentos Engraçados, Erros e Trapalhadas, Eventos Importantes e Outros.
+ 3. Montar: clique em "Gerar Montagem com IA" (Ferramentas Rápidas). A sequência aparece na timeline (faixa V1) e na
+    prévia. "Gerar Novas Partes" cria outra variação.
+ 4. Editar à mão na timeline:
+    - Faixas: V1 principal, V2 vídeos extras, V3 overlay, A1 áudio original, A2 músicas, A3 efeitos.
+    - Arraste um clipe para reordenar. Arraste as bordas para ajustar o início e o fim.
+    - Atalhos: Espaço reproduz/pausa · B ferramenta de corte (Esc sai) · S divide no cursor · Ctrl+D duplica ·
+      Delete exclui · Ctrl+Z desfaz · Ctrl+Y refaz · N liga/desliga o snap magnético · Ctrl+roda do mouse (ou Ctrl+= e
+      Ctrl+-) dá zoom · Shift+Z ajusta à janela · Home/End vão ao início/fim · setas andam quadro a quadro
+      (Shift = 1 s) · Ctrl+A seleciona tudo.
+ 5. Salvar: "Salvar Projeto" ou Ctrl+S (arquivos .aae). Abrir: Ctrl+O.
+ 6. Exportar: "Exportar Vídeo" (canto inferior direito) ou Ctrl+E. Usa a placa NVIDIA (NVENC) quando possível e volta
+    sozinho para a CPU se falhar. O programa confere o arquivo exportado no final.
+
+ONDE FICAM SEUS ARQUIVOS
+ - Pasta %APPDATA%\AIAutoEditor\ com as subpastas: projects (projetos), exports (vídeos exportados, a menos que você
+   escolha outra pasta), cache, models e logs.
+ - O cache respeita o limite definido em Configurações: acima dele, os arquivos menos usados são apagados.
+
+SE ALGO DER ERRADO
+ - "Python 3.12 não encontrado": instale em python.org marcando "Add python.exe to PATH" e rode COMECE_AQUI.bat de novo.
+ - O build para no meio: não feche a janela. Copie as últimas linhas e me envie.
+ - Análise lenta ou sem GPU: rode DIAGNOSTICO_IA.bat e veja o relatório.
+
+O QUE TESTAR E ME ENVIAR
+ 1. O programa abre? Redimensione a janela: algo ficou cortado ou sobreposto?
+ 2. Importe um vídeo curto de gameplay, analise e gere a montagem.
+ 3. Editor manual: arraste clipes (inclusive um clipe maior para o início da faixa), divida, desfaça e refaça.
+ 4. Exporte e assista no player: há engasgos ou dessincronia?
+ 5. Uma tela de carregamento com música foi marcada como ação? Tiros e explosões foram encontrados?
+ 6. Envie: prints, o diagnostico_ia.txt (DIAGNOSTICO_IA.bat) e o autoteste_relatorio.txt (DIAGNOSTICO.bat).
